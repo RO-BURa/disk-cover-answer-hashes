@@ -1,0 +1,18 @@
+{
+  "protocol": "diskcover-minpoly-v1",
+  "date": "2026-12-27",
+  "cells": [
+    {
+      "n": 37,
+      "sha256": "3ab2a37c770ee38d6e1ef0ef6434252af5e2723deb140b79a4e0396c3150b5ce"
+    },
+    {
+      "n": 43,
+      "sha256": "6557a646d918140bfd0fa0e6318f95c4cc81b7b5c4469c5a31adad304d9a2999"
+    },
+    {
+      "n": 49,
+      "sha256": "a6c374d4bbe56388a344f2d2bc92daa3dd19b42baf560bdff1c253b915d7f781"
+    }
+  ]
+}
